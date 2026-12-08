@@ -15,7 +15,7 @@ An interactive 4-page Power BI dashboard that analyses employee attrition, key d
 
 ## Dataset
 
-`CodeAlpha_HR_Dataset.xlsx` has three data sheets:
+`codealpha hr data set.pbix` has three data sheets:
 
 - **Employees:** 500 rows (department, job role, salary, overtime, satisfaction, performance, tenure, attrition status)
 - **Recruitment:** 172 hires (source, applicants, interviews, days to fill, cost per hire)
@@ -45,9 +45,9 @@ Power BI, DAX, Excel
 
 ## Files
 
-- `HR_Analytics_Dashboard.pbix`: the Power BI report (rename to match your file)
+codealpha hr data set.pbix
 - `CodeAlpha_HR_Dataset.xlsx`: the dataset
-- `screenshots/`: images of each dashboard page
+- `HR IMAGE/`: images of each dashboard page
 
 ## Author
 
